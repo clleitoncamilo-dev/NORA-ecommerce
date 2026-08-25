@@ -1,0 +1,19 @@
+# Configuração local da base de dados
+config/database.php
+
+# Base de dados local
+*.sql
+
+# Backups
+backup/
+
+# Dependências
+node_modules/
+
+# Variáveis de ambiente
+.env
+.env.*
+
+# Ficheiros do sistema
+.DS_Store
+Thumbs.db
